@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="alumniData">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="alumni" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nim" type="xs:string"/>
+                            <xs:element name="nama_mahasiswa" type="xs:string"/>
+                            <xs:element name="tahun_lulus" type="xs:integer"/>
+                            <xs:element name="ipk_akhir" type="xs:decimal"/>
+                            <xs:element name="pekerjaan" type="xs:string"/>
+                            <xs:element name="perusahaan" type="xs:string"/>
+                            <xs:element name="gaji_awal" type="xs:integer"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

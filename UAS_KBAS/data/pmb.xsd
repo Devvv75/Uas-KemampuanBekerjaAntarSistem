@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="pmb">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="pendaftar" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="nim" type="xs:string"/>
+                            <xs:element name="id_pendaftar" type="xs:string"/>
+                            <xs:element name="nama_mahasiswa" type="xs:string"/>
+                            <xs:element name="jenis_kelamin" type="xs:string"/>
+                            <xs:element name="asal_sekolah" type="xs:string"/>
+                            <xs:element name="prodi" type="xs:string"/>
+                            <xs:element name="jalur_masuk" type="xs:string"/>
+                            <xs:element name="tahun_masuk" type="xs:integer"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

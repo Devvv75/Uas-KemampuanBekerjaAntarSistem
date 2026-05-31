@@ -1,0 +1,416 @@
+{
+    "mahasiswa_terintegrasi": [
+        {
+            "nim": "2510102043",
+            "nama_mahasiswa": "Qasim Malik",
+            "tahun_lulus": "2021",
+            "pekerjaan": "IT Auditor",
+            "perusahaan": "PwC",
+            "gaji_awal": "10500000"
+        },
+        {
+            "nim": "2510102015",
+            "nama_mahasiswa": "Oki Setiana",
+            "asal_sekolah": "SMA 2 Makassar",
+            "prodi_pmb": "Ilmu Komputer",
+            "jalur_masuk": "SNBP",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102001",
+            "nama_mahasiswa": "Andi Saputra",
+            "asal_sekolah": "SMA 1 Jakarta",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.8,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "Software Engineer",
+            "perusahaan": "Gojek",
+            "gaji_awal": "10000000"
+        },
+        {
+            "nim": "2510102011",
+            "nama_mahasiswa": "Kiki Fatmala",
+            "asal_sekolah": "SMA 1 Bali",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102016",
+            "nama_mahasiswa": "Putri Titian",
+            "asal_sekolah": "SMA 1 Manado",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102031",
+            "nama_mahasiswa": "Elly Sugigi",
+            "tahun_lulus": "2025",
+            "pekerjaan": "Web Developer",
+            "perusahaan": "PT KAI",
+            "gaji_awal": "7000000"
+        },
+        {
+            "nim": "2510102032",
+            "nama_mahasiswa": "Farhan Halim",
+            "tahun_lulus": "2025",
+            "pekerjaan": "Backend Engineer",
+            "perusahaan": "Bank Mandiri",
+            "gaji_awal": "9000000"
+        },
+        {
+            "nim": "2510102019",
+            "nama_mahasiswa": "Susi Susanti",
+            "asal_sekolah": "SMA 2 Samarinda",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102038",
+            "nama_mahasiswa": "Lutfi Agizal",
+            "tahun_lulus": "2023",
+            "pekerjaan": "Project Manager",
+            "perusahaan": "Astra",
+            "gaji_awal": "12000000"
+        },
+        {
+            "nim": "2510102036",
+            "nama_mahasiswa": "Jamiludin",
+            "tahun_lulus": "2024",
+            "pekerjaan": "Cloud Architect",
+            "perusahaan": "AWS Indonesia",
+            "gaji_awal": "15000000"
+        },
+        {
+            "nim": "2510102013",
+            "nama_mahasiswa": "Maya Septha",
+            "asal_sekolah": "SMA 3 Padang",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102035",
+            "nama_mahasiswa": "Irfan Hakim",
+            "tahun_lulus": "2024",
+            "pekerjaan": "QA Engineer",
+            "perusahaan": "Ovo",
+            "gaji_awal": "7500000"
+        },
+        {
+            "nim": "2510102010",
+            "nama_mahasiswa": "Joko Widodo",
+            "asal_sekolah": "SMA 2 Solo",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.1,
+            "status_akademik": "Aktif"
+        },
+        {
+            "nim": "2510102028",
+            "nama_mahasiswa": "Bayu Skak",
+            "prodi_akademik": "Ilmu Komputer",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.88,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102009",
+            "nama_mahasiswa": "Indra Wijaya",
+            "asal_sekolah": "SMA 1 Tangerang",
+            "prodi_pmb": "Ilmu Komputer",
+            "jalur_masuk": "SNBP",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Ilmu Komputer",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.3,
+            "status_akademik": "Aktif"
+        },
+        {
+            "nim": "2510102007",
+            "nama_mahasiswa": "Gilang Dirga",
+            "asal_sekolah": "SMA 2 Depok",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.85,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "AI Engineer",
+            "perusahaan": "Bukalapak",
+            "gaji_awal": "11000000"
+        },
+        {
+            "nim": "2510102018",
+            "nama_mahasiswa": "Rian Ekky",
+            "asal_sekolah": "SMA 1 Pontianak",
+            "prodi_pmb": "Ilmu Komputer",
+            "jalur_masuk": "SNBP",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102021",
+            "nama_mahasiswa": "Umar Bin Khattab",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.65,
+            "status_akademik": "Aktif"
+        },
+        {
+            "nim": "2510102026",
+            "nama_mahasiswa": "Zaki Mubarak",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.25,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102012",
+            "nama_mahasiswa": "Lia Ananda",
+            "asal_sekolah": "SMA 2 Medan",
+            "prodi_pmb": "Ilmu Komputer",
+            "jalur_masuk": "SNBP",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102037",
+            "nama_mahasiswa": "Kurnia Meiga",
+            "tahun_lulus": "2023",
+            "pekerjaan": "IT Support",
+            "perusahaan": "Pertamina",
+            "gaji_awal": "6500000"
+        },
+        {
+            "nim": "2510102030",
+            "nama_mahasiswa": "Dika Raditya",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.77,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102024",
+            "nama_mahasiswa": "Xena Warrior",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.55,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102033",
+            "nama_mahasiswa": "Gita Gutawa",
+            "tahun_lulus": "2025",
+            "pekerjaan": "UI/UX Designer",
+            "perusahaan": "BCA",
+            "gaji_awal": "8500000"
+        },
+        {
+            "nim": "2510102003",
+            "nama_mahasiswa": "Citra Lestari",
+            "asal_sekolah": "SMA 3 Surabaya",
+            "prodi_pmb": "Ilmu Komputer",
+            "jalur_masuk": "SNBP",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Ilmu Komputer",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.9,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "Data Scientist",
+            "perusahaan": "Traveloka",
+            "gaji_awal": "12000000"
+        },
+        {
+            "nim": "2510102040",
+            "nama_mahasiswa": "Nanda Arsyinta",
+            "tahun_lulus": "2022",
+            "pekerjaan": "Product Manager",
+            "perusahaan": "Blibli",
+            "gaji_awal": "13000000"
+        },
+        {
+            "nim": "2510102008",
+            "nama_mahasiswa": "Hani Nurhaliza",
+            "asal_sekolah": "SMA 3 Bekasi",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.2,
+            "status_akademik": "Aktif"
+        },
+        {
+            "nim": "2510102014",
+            "nama_mahasiswa": "Nina Bobo",
+            "asal_sekolah": "SMA 1 Palembang",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102020",
+            "nama_mahasiswa": "Tono Suratman",
+            "asal_sekolah": "SMA 1 Balikpapan",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102004",
+            "nama_mahasiswa": "Dewi Anggraeni",
+            "asal_sekolah": "SMA 4 Malang",
+            "prodi_pmb": "Teknologi Informasi",
+            "jalur_masuk": "SNBT",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.7,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "Network Engineer",
+            "perusahaan": "Telkomsel",
+            "gaji_awal": "8500000"
+        },
+        {
+            "nim": "2510102017",
+            "nama_mahasiswa": "Qori Sandioriva",
+            "asal_sekolah": "SMA 2 Aceh",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022"
+        },
+        {
+            "nim": "2510102041",
+            "nama_mahasiswa": "Opan Sopandi",
+            "tahun_lulus": "2022",
+            "pekerjaan": "Technical Writer",
+            "perusahaan": "Ruangguru",
+            "gaji_awal": "6000000"
+        },
+        {
+            "nim": "2510102022",
+            "nama_mahasiswa": "Vina Panduwinata",
+            "prodi_akademik": "Ilmu Komputer",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.45,
+            "status_akademik": "Aktif"
+        },
+        {
+            "nim": "2510102002",
+            "nama_mahasiswa": "Budi Santoso",
+            "asal_sekolah": "SMA 2 Bandung",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.6,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "System Analyst",
+            "perusahaan": "Tokopedia",
+            "gaji_awal": "9000000"
+        },
+        {
+            "nim": "2510102027",
+            "nama_mahasiswa": "Arya Wiguna",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.15,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102029",
+            "nama_mahasiswa": "Cinta Penelope",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.33,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102042",
+            "nama_mahasiswa": "Panji Petualang",
+            "tahun_lulus": "2022",
+            "pekerjaan": "Security Analyst",
+            "perusahaan": "CyberTrend",
+            "gaji_awal": "11000000"
+        },
+        {
+            "nim": "2510102005",
+            "nama_mahasiswa": "Eka Pratama",
+            "asal_sekolah": "SMA 5 Semarang",
+            "prodi_pmb": "Sistem Informasi",
+            "jalur_masuk": "Mandiri",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Sistem Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.5,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "IT Consultant",
+            "perusahaan": "Accenture",
+            "gaji_awal": "9500000"
+        },
+        {
+            "nim": "2510102025",
+            "nama_mahasiswa": "Yudi Latif",
+            "prodi_akademik": "Ilmu Komputer",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.95,
+            "status_akademik": "Lulus"
+        },
+        {
+            "nim": "2510102006",
+            "nama_mahasiswa": "Fajar Siddiq",
+            "asal_sekolah": "SMA 1 Bogor",
+            "prodi_pmb": "Ilmu Komputer",
+            "jalur_masuk": "SNBP",
+            "tahun_masuk": "2022",
+            "prodi_akademik": "Ilmu Komputer",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.4,
+            "status_akademik": "Lulus",
+            "tahun_lulus": "2026",
+            "pekerjaan": "Data Analyst",
+            "perusahaan": "Shopee",
+            "gaji_awal": "8000000"
+        },
+        {
+            "nim": "2510102039",
+            "nama_mahasiswa": "Maman Abdurrahman",
+            "tahun_lulus": "2023",
+            "pekerjaan": "Business Analyst",
+            "perusahaan": "Unilever",
+            "gaji_awal": "9500000"
+        },
+        {
+            "nim": "2510102034",
+            "nama_mahasiswa": "Hadi Pranoto",
+            "tahun_lulus": "2024",
+            "pekerjaan": "DevOps Engineer",
+            "perusahaan": "Dana",
+            "gaji_awal": "10000000"
+        },
+        {
+            "nim": "2510102023",
+            "nama_mahasiswa": "Wawan Setiawan",
+            "prodi_akademik": "Teknologi Informasi",
+            "fakultas": "Ilmu Komputer",
+            "ipk": 3.75,
+            "status_akademik": "Aktif"
+        }
+    ]
+}

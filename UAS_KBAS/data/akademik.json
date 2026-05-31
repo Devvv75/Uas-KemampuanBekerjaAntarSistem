@@ -1,0 +1,24 @@
+{
+    "mahasiswa": [
+        {"nim": "2510102001", "nama_mahasiswa": "Andi Saputra", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Basis Data", "ipk": 3.8, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102002", "nama_mahasiswa": "Budi Santoso", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Interoperabilitas", "ipk": 3.6, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102003", "nama_mahasiswa": "Citra Lestari", "prodi": "Ilmu Komputer", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Machine Learning", "ipk": 3.9, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102004", "nama_mahasiswa": "Dewi Anggraeni", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Jaringan Komputer", "ipk": 3.7, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102005", "nama_mahasiswa": "Eka Pratama", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Sistem Pakar", "ipk": 3.5, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102006", "nama_mahasiswa": "Fajar Siddiq", "prodi": "Ilmu Komputer", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Data Mining", "ipk": 3.4, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102007", "nama_mahasiswa": "Gilang Dirga", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Kecerdasan Buatan", "ipk": 3.85, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102008", "nama_mahasiswa": "Hani Nurhaliza", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Manajemen Proyek", "ipk": 3.2, "total_sks": 110, "status": "Aktif"}},
+        {"nim": "2510102009", "nama_mahasiswa": "Indra Wijaya", "prodi": "Ilmu Komputer", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Visi Komputer", "ipk": 3.3, "total_sks": 115, "status": "Aktif"}},
+        {"nim": "2510102010", "nama_mahasiswa": "Joko Widodo", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2022, "akademik": {"mata_kuliah_terakhir": "Cloud Computing", "ipk": 3.1, "total_sks": 120, "status": "Aktif"}},
+        {"nim": "2510102021", "nama_mahasiswa": "Umar Bin Khattab", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2021, "akademik": {"mata_kuliah_terakhir": "Skripsi", "ipk": 3.65, "total_sks": 140, "status": "Aktif"}},
+        {"nim": "2510102022", "nama_mahasiswa": "Vina Panduwinata", "prodi": "Ilmu Komputer", "fakultas": "Ilmu Komputer", "angkatan": 2021, "akademik": {"mata_kuliah_terakhir": "Kerja Praktek", "ipk": 3.45, "total_sks": 135, "status": "Aktif"}},
+        {"nim": "2510102023", "nama_mahasiswa": "Wawan Setiawan", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2021, "akademik": {"mata_kuliah_terakhir": "Metodologi Penelitian", "ipk": 3.75, "total_sks": 138, "status": "Aktif"}},
+        {"nim": "2510102024", "nama_mahasiswa": "Xena Warrior", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2020, "akademik": {"mata_kuliah_terakhir": "Audit SI", "ipk": 3.55, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102025", "nama_mahasiswa": "Yudi Latif", "prodi": "Ilmu Komputer", "fakultas": "Ilmu Komputer", "angkatan": 2020, "akademik": {"mata_kuliah_terakhir": "Kriptografi", "ipk": 3.95, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102026", "nama_mahasiswa": "Zaki Mubarak", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2020, "akademik": {"mata_kuliah_terakhir": "IoT", "ipk": 3.25, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102027", "nama_mahasiswa": "Arya Wiguna", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2020, "akademik": {"mata_kuliah_terakhir": "ERP", "ipk": 3.15, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102028", "nama_mahasiswa": "Bayu Skak", "prodi": "Ilmu Komputer", "fakultas": "Ilmu Komputer", "angkatan": 2020, "akademik": {"mata_kuliah_terakhir": "Animasi", "ipk": 3.88, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102029", "nama_mahasiswa": "Cinta Penelope", "prodi": "Teknologi Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2019, "akademik": {"mata_kuliah_terakhir": "Mobile Programming", "ipk": 3.33, "total_sks": 144, "status": "Lulus"}},
+        {"nim": "2510102030", "nama_mahasiswa": "Dika Raditya", "prodi": "Sistem Informasi", "fakultas": "Ilmu Komputer", "angkatan": 2019, "akademik": {"mata_kuliah_terakhir": "E-Commerce", "ipk": 3.77, "total_sks": 144, "status": "Lulus"}}
+    ]
+}

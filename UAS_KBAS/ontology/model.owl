@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102002">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Tokopedia"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102005">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 5 Semarang</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102040">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102040</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nanda Arsyinta</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102040"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102024">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.55</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102023">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102023</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wawan Setiawan</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102009</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Indra Wijaya</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102009"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102009"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102029">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.33</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102019">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102019</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Susi Susanti</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102019"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Traveloka">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102041">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102041</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Opan Sopandi</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102041"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Unilever">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102004">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 4 Malang</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102016">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Manado</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102017">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102017</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Qori Sandioriva</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102017"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102003">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.9</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102033">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_BCA"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102023">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.75</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aktif</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102032">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Bank_Mandiri"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102015">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Makassar</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBP</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102011">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102011</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kiki Fatmala</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102001">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102001</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Andi Saputra</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102001"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102001"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102024">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102024</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xena Warrior</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102034">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102034</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hadi Pranoto</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102034"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102001">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Gojek"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102038">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Astra"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102007">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.85</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102031">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102031</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elly Sugigi</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102031"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102013">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102013</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maya Septha</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102013"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Ovo">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102039">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Unilever"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102031">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_PT_KAI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102005">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Accenture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102002">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.6</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102012">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Medan</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBP</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102025">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.95</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102037">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102037</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kurnia Meiga</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102037"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102001">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Jakarta</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102006">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102006</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fajar Siddiq</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102006"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102006"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102014">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102014</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nina Bobo</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102014"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102003">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102003</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Citra Lestari</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102003"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102003"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102003"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102006">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Shopee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102004">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102004</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dewi Anggraeni</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102004"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102004"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102004"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102030">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102030</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dika Raditya</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102030"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102038">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102038</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lutfi Agizal</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102038"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102033">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102033</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gita Gutawa</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102033"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102040">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Blibli"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102014">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Palembang</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_CyberTrend">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102003">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 3 Surabaya</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBP</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102015">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102015</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oki Setiana</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102015"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Gojek">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102019">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Samarinda</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102012">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102012</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lia Ananda</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102012"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#gajiAwal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102026">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102026</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zaki Mubarak</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102026"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102035">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Ovo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102037">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Pertamina"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102026">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.25</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102042">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102042</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Panji Petualang</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102042"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102011">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Bali</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Tangerang</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBP</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102041">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Ruangguru"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102007">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Depok</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102002">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Bandung</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102043">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102043</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Qasim Malik</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102043"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102001">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.8</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.2</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aktif</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102006">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Bogor</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBP</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.1</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aktif</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102008</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hani Nurhaliza</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102008"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102008"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#punyaNIM">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102010</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Joko Widodo</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102010"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102010"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102039">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102039</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maman Abdurrahman</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102039"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102008">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 3 Bekasi</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102018">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102018</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rian Ekky</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102018"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102028">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.88</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Bukalapak">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Bank_Mandiri">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102018">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Pontianak</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBP</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102042">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_CyberTrend"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102030">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.77</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102007">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102007</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gilang Dirga</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102007"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102007"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102007"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#tahunLulus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102003">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Traveloka"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102022">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102022</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vina Panduwinata</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102027">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.15</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102006">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.4</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102034">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Dana"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102016">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102016</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Putri Titian</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102016"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102020">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 1 Balikpapan</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102010">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Solo</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102025">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102025</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yudi Latif</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102002">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102002</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Budi Santoso</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102002"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102002"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102002"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102021">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102021</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Umar Bin Khattab</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102021"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102035">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102035</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Irfan Hakim</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102035"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102032">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102032</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Farhan Halim</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102032"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102021">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.65</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aktif</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#hasAlumni">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102004">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Telkomsel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102028">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102028</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bayu Skak</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102028"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_AWS_Indonesia">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Blibli">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102036">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102036</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jamiludin</ex:punyaNama>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102036"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#bekerjaDi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102005">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102005</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eka Pratama</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102005"/>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102005"/>
+    <ex:hasAlumni rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102005"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Accenture">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102007">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2026</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Bukalapak"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102017">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 2 Aceh</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mandiri</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102004">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.7</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Shopee">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102009">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.3</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aktif</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102005">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.5</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lulus</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102029">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102029</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cinta Penelope</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102029"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_PT_KAI">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102027">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102027</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arya Wiguna</ex:punyaNama>
+    <ex:hasAkademik rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102027"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102043">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10500000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_PwC"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Tokopedia">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#nilaiIPK">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa_2510102020">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa"/>
+    <ex:punyaNIM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2510102020</ex:punyaNIM>
+    <ex:punyaNama rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tono Suratman</ex:punyaNama>
+    <ex:hasPMB rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_BCA">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_PwC">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Ruangguru">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#jalurMasuk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Pertamina">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Dana">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB_2510102013">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#PMB"/>
+    <ex:asalSekolah rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SMA 3 Padang</ex:asalSekolah>
+    <ex:jalurMasuk rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SNBT</ex:jalurMasuk>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#hasAkademik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#asalSekolah">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Telkomsel">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik_2510102022">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Akademik"/>
+    <ex:nilaiIPK rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.45</ex:nilaiIPK>
+    <ex:statusAkademik rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aktif</ex:statusAkademik>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni_2510102036">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Alumni"/>
+    <ex:tahunLulus rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</ex:tahunLulus>
+    <ex:gajiAwal rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15000000</ex:gajiAwal>
+    <ex:bekerjaDi rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_AWS_Indonesia"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#punyaNama">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#hasPMB">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Mahasiswa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#statusAkademik">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan_Astra">
+    <rdf:type rdf:resource="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#Perusahaan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/uaskbas/ontologies/2026/interoperability#">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>
